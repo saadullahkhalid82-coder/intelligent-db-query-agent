@@ -9,6 +9,3 @@ venv/
 # Database
 company.db
 
-# IDE
-.vscode/
-.idea/
